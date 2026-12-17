@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block main %}
+<style>
+{ autopadding20px}
+main-col{flex3}
+side-col{flex1min-width260px}
+post-card{displayflexgap16pxbackgroundborder1px solidborder-radius10pxpadding14pxmargin-bottom16px}
+post-cover{width220pxheight140pxobject-fitcoverborder-radius6pxflex-shrink0}
+post-info{flex1}
+post-title{font-size18pxfont-weightboldcolortext-decorationnone}
+post-desc{colorfont-size14pxmargin8px -height1}
+post-date{colorfont-size13px}
+side-box{backgroundborder1px solidborder-radius10pxpadding16pxmargin-bottom16px}
+side-title{font-weightboldmargin-bottom10pxborder-bottom1px solidpadding-bottom6px}
+side-item{padding6px size14px}
+@media(max-width768px){container{flex-directioncolumn}post-card{flex-directioncolumn}post-cover{width100htauto}}
+</style>
+<div class
+  <div class
+    {% for article in articles %}
+    <div class
+      <img class
+      <div class
+        <a class</a>
+        <div class</div>
+        <div class</div>
+      </div>
+    </div>
+    {% endfor %}
+    <div class
+      {{ pagination | safe }}
+    </div>
+  </div>
+  <div class
+    <div class
+      <div class</div>
+      {% for a in articles[:8] %}
+      <div class<a href</a></div>
+      {% endfor %}
+    </div>
+    <div class
+      <div class</div>
+      {% for tag in tags %}
+      <div class<a href</a></div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% endblock %}
